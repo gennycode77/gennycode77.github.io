@@ -1,0 +1,25 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gennaro.myradioita",
+      "sha256_cert_fingerprints": [
+        "56:58:86:D2:A6:D7:E2:C5:83:EC:9D:6F:E2:32:2E:80:2B:9F:3C:2C:3D:C3:85:0D:1E:35:6B:37:C2:1F:5C:E4",
+        "B3:97:1E:DA:42:9A:EF:C3:BA:19:84:40:81:01:73:5D:F2:27:B3:AA:2E:37:51:21:3A:A8:31:CB:F9:27:87:FE",
+        "F4:A2:20:BD:4A:F7:5D:8B:F6:AD:A0:A3:3C:5C:B3:28:7A:37:66:95:07:5D:A3:EA:68:39:0E:C8:0E:5F:E0:5B",
+        "79:77:E1:FA:FA:51:25:AB:6B:22:D2:68:2D:4A:B1:E4:DE:EA:48:F6:F6:1E:B7:0F:41:83:81:EE:D0:E3:FF:79"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gennaro.myradioita.mondo",
+      "sha256_cert_fingerprints": [
+        "79:77:E1:FA:FA:51:25:AB:6B:22:D2:68:2D:4A:B1:E4:DE:EA:48:F6:F6:1E:B7:0F:41:83:81:EE:D0:E3:FF:79"
+      ]
+    }
+  }
+]
