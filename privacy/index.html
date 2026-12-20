@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio GeGe – Informativa sulla privacy</title>
+<style>
+  :root { --bg: #ffffff; --text: #1d1d1f; --muted: #5f6368; --line: #e3e3e6; --accent: #3a57b5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141518; --text: #e8e8ea; --muted: #a0a3a8; --line: #2c2e33; --accent: #aebdff; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; color: var(--accent); }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; }
+  .date { color: var(--muted); margin-bottom: 24px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Informativa sulla privacy di Radio GeGe</h1>
+<p class="date">Ultimo aggiornamento: 20 dicembre 2026 (versione 2.0)</p>
+
+<p>Radio GeGe è un'app per Android che permette di ascoltare le radio di tutto il mondo, i podcast e i file MP3 salvati sul telefono. Questa pagina spiega quali dati usa l'app, dove vanno e perché.</p>
+
+<p><strong>In breve:</strong> l'app non ha account, non contiene pubblicità e non usa strumenti di statistica o di tracciamento. Quasi tutto quello che l'app ricorda resta sul telefono. L'unica eccezione è il controllo di RadioGeGe Pro: per verificare l'acquisto e la prova gratuita, l'app invia al server dello sviluppatore un codice anonimo del telefono, descritto più sotto. Per funzionare l'app si collega anche ad alcuni servizi esterni, elencati qui sotto.</p>
+
+<h2>Chi è il titolare</h2>
+<p>Gennaro Dinacci, contattabile all'indirizzo <a href="mailto:azienda.digit@gmail.com">azienda.digit@gmail.com</a>.</p>
+
+<h2>Dati che restano sul telefono</h2>
+<p>L'app salva nella propria memoria interna, senza inviarli a nessuno:</p>
+<ul>
+  <li>il paese e la lingua scelti al primo avvio;</li>
+  <li>radio e brani preferiti, radio ascoltate di recente, la zona scelta per il filtro delle radio;</li>
+  <li>i podcast seguiti, le puntate ascoltate o da «Ascoltare dopo» e le puntate scaricate per l'ascolto senza rete;</li>
+  <li>le impostazioni (per esempio la cartella degli MP3, il tema grafico e l'opzione «Video solo su Wi-Fi»);</li>
+  <li>il punto in cui si era interrotto l'ascolto, per riprendere da lì;</li>
+  <li>copertine e informazioni sui brani (album, anno, genere) trovate online o lette dai file, e le modifiche ai tag fatte nell'app;</li>
+  <li>lo stato di RadioGeGe Pro (acquistato, in prova o gratis).</li>
+</ul>
+<p>Impostazioni, preferiti, podcast seguiti e l'elenco dei tuoi brani MP3 (titolo, artista, durata e le tue modifiche, mai i file) possono essere inclusi nel backup automatico di Android, se è attivo sul telefono: in quel caso li conserva Google nel tuo account, secondo le impostazioni di backup del dispositivo, e tornano su un telefono nuovo. Lo sviluppatore non ha accesso a quel backup.</p>
+
+<h2>RadioGeGe Pro: acquisto, prova e controllo</h2>
+<p>RadioGeGe Pro si acquista una sola volta tramite Google Play. Il pagamento lo gestisce Google: lo sviluppatore non riceve mai i dati della tua carta né il tuo nome o la tua email.</p>
+<p>Per evitare copie modificate dell'app e controllare acquisto e prova gratuita, l'app chiede a Google Play un attestato (API Play Integrity) che dice se l'app è quella originale del Play Store, e lo invia al server dello sviluppatore (radiogege.duckdns.org) insieme a:</p>
+<ul>
+  <li>un <strong>codice anonimo del telefono</strong>, ricavato dall'identificativo di Android dell'app (ANDROID_ID) con una funzione irreversibile (SHA-256): non permette di risalire a te né al telefono;</li>
+  <li>il <strong>codice dell'acquisto</strong> di Google Play, se hai comprato il Pro;</li>
+  <li>se hai avviato la <strong>prova gratuita</strong> e quando.</li>
+</ul>
+<p>Il server chiede conferma a Google e risponde all'app. Conserva soltanto il codice anonimo del telefono e la data di inizio della prova, perché la prova di 30 giorni si può fare una volta sola. Non conserva altro. Il controllo avviene al massimo ogni 12 ore, e subito dopo un acquisto o l'inizio della prova.</p>
+<p>Base giuridica: esecuzione del contratto di acquisto e legittimo interesse a prevenire abusi. Puoi chiedere la cancellazione del codice anonimo scrivendo all'indirizzo indicato sopra: in quel caso la prova gratuita potrà essere riattivata.</p>
+
+<h2>I file musicali del telefono</h2>
+<p>Con il permesso di accesso ai file audio, l'app legge i file della cartella che scegli: titolo, artista, album, anno, genere, copertina e le playlist .m3u che si trovano nella stessa cartella. I file non vengono caricati da nessuna parte. Vengono modificati solo quando cambi i tag di un brano e dai ad Android il permesso di scrivere nella cartella.</p>
+<p>Per completare le informazioni che mancano (copertina, album, anno, genere), l'app invia al servizio di ricerca di iTunes (Apple) <strong>solo il nome dell'artista e il titolo del brano</strong>. Lo stesso succede per il brano in onda su una radio, per mostrarne la copertina. Non vengono inviati il file, il suo nome, né alcun identificativo tuo o del telefono.</p>
+<p>Se chiedi di suggerire i temi dei brani (per esempio Natale o Estate), l'app invia a MusicBrainz <strong>solo il nome dell'artista e il titolo del brano</strong>, per leggere le etichette che gli utenti hanno dato a quel brano. I temi si aggiungono solo quando li confermi.</p>
+<p>Se sposti un brano nel cestino dall'app, Android chiede ogni volta una conferma: il file resta recuperabile dal cestino per 30 giorni.</p>
+
+<h2>Servizi esterni che l'app contatta</h2>
+<p>Come succede con qualsiasi collegamento a internet, ogni servizio contattato riceve l'indirizzo IP del telefono e informazioni tecniche sulla richiesta. L'app non aggiunge identificativi personali.</p>
+<table>
+  <tr><th>Servizio</th><th>A cosa serve</th><th>Cosa riceve</th></tr>
+  <tr><td>radio-browser.info</td><td>Elenco delle radio del paese scelto</td><td>Il paese scelto</td></tr>
+  <tr><td>iTunes (Apple), catalogo dei podcast</td><td>Ricerca e classifiche dei podcast</td><td>Le parole cercate e il paese scelto</td></tr>
+  <tr><td>Siti degli editori dei podcast</td><td>Elenco delle puntate, audio e avviso delle nuove puntate</td><td>La richiesta del feed o della puntata</td></tr>
+  <tr><td>Google Play (Billing, Integrity, Recensioni)</td><td>Acquisto del Pro, controllo dell'app originale, richiesta di recensione</td><td>Quanto previsto dai servizi di Google Play</td></tr>
+  <tr><td>Server dello sviluppatore (radiogege.duckdns.org)</td><td>Controllo di acquisto e prova del Pro</td><td>Vedi la sezione su RadioGeGe Pro</td></tr>
+  <tr><td>Ricerca Google</td><td>Testo della canzone, solo se lo chiedi</td><td>Artista e titolo del brano</td></tr>
+  <tr><td>Server delle emittenti e dei loro fornitori di streaming</td><td>Ascolto delle radio e dei video</td><td>La richiesta del flusso audio o video</td></tr>
+  <tr><td>Siti delle emittenti, RaiPlay Sound, Radioplayer</td><td>Titolo in onda, programma e conduttori</td><td>Il nome della radio o del programma</td></tr>
+  <tr><td>iTunes Search (Apple)</td><td>Copertine e informazioni sui brani</td><td>Artista e titolo del brano</td></tr>
+  <tr><td>MusicBrainz (MetaBrainz Foundation)</td><td>Temi suggeriti per i brani, solo se li chiedi</td><td>Artista e titolo del brano</td></tr>
+  <tr><td>Siti delle radio, myradioonline.it, Google, DuckDuckGo</td><td>Loghi delle radio</td><td>L'indirizzo del sito della radio</td></tr>
+</table>
+<p>I flussi delle radio arrivano dai server delle emittenti, che possono inserire pubblicità e trattare dati secondo le proprie informative. Radio GeGe non controlla quei servizi: per sapere come usano i dati, fai riferimento alle informative di ciascuno.</p>
+
+<h2>Permessi richiesti</h2>
+<ul>
+  <li><strong>Internet e stato della rete</strong>: per ascoltare le radio e sapere se sei su Wi-Fi o su dati mobili.</li>
+  <li><strong>Accesso ai file audio</strong>: per ascoltare i tuoi MP3. È facoltativo: senza, l'app funziona solo con le radio.</li>
+  <li><strong>Notifiche e riproduzione in background</strong>: per continuare l'ascolto a schermo spento, mostrare i comandi nella notifica e avvisarti delle nuove puntate dei podcast, se lo attivi.</li>
+  <li><strong>Modifica impostazioni di sistema</strong>: solo se scegli di usare un brano come suoneria. È facoltativo.</li>
+</ul>
+
+<h2>Android Auto</h2>
+<p>Se usi l'app in auto, Android Auto riceve i nomi delle radio e dei brani, i loghi e le copertine, per mostrarli sullo schermo dell'auto. Questi dati passano solo fra il telefono e l'auto.</p>
+
+<h2>Minori</h2>
+<p>L'app non è rivolta ai bambini e non raccoglie consapevolmente dati di minori.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Lo sviluppatore conserva solo il codice anonimo del telefono e la data di inizio della prova del Pro, descritti sopra. Puoi chiedere di vederli o cancellarli scrivendo all'indirizzo indicato sopra. Puoi cancellare in qualsiasi momento tutto quello che l'app ha salvato dalle impostazioni di Android («Cancella dati» dell'app) oppure disinstallandola. Per qualsiasi domanda puoi scrivere all'indirizzo indicato sopra. Hai comunque il diritto di presentare reclamo al Garante per la protezione dei dati personali.</p>
+
+<h2>Modifiche</h2>
+<p>Se l'app cambierà il modo in cui usa i dati, questa pagina verrà aggiornata e la data in alto cambierà.</p>
+</main>
+</body>
+</html>
