@@ -25,7 +25,7 @@
 <body>
 <main>
 <h1>Informativa sulla privacy di Radio GeGe</h1>
-<p class="date">Ultimo aggiornamento: 20 dicembre 2026 (versione 2.0)</p>
+<p class="date">Ultimo aggiornamento: 26 dicembre 2026 (versione 2.1)</p>
 
 <p>Radio GeGe è un'app per Android che permette di ascoltare le radio di tutto il mondo, i podcast e i file MP3 salvati sul telefono. Questa pagina spiega quali dati usa l'app, dove vanno e perché.</p>
 
@@ -59,9 +59,10 @@
 <p>Base giuridica: esecuzione del contratto di acquisto e legittimo interesse a prevenire abusi. Puoi chiedere la cancellazione del codice anonimo scrivendo all'indirizzo indicato sopra: in quel caso la prova gratuita potrà essere riattivata.</p>
 
 <h2>I file musicali del telefono</h2>
-<p>Con il permesso di accesso ai file audio, l'app legge i file della cartella che scegli: titolo, artista, album, anno, genere, copertina e le playlist .m3u che si trovano nella stessa cartella. I file non vengono caricati da nessuna parte. Vengono modificati solo quando cambi i tag di un brano e dai ad Android il permesso di scrivere nella cartella.</p>
-<p>Per completare le informazioni che mancano (copertina, album, anno, genere), l'app invia al servizio di ricerca di iTunes (Apple) <strong>solo il nome dell'artista e il titolo del brano</strong>. Lo stesso succede per il brano in onda su una radio, per mostrarne la copertina. Non vengono inviati il file, il suo nome, né alcun identificativo tuo o del telefono.</p>
-<p>Se chiedi di suggerire i temi dei brani (per esempio Natale o Estate), l'app invia a MusicBrainz <strong>solo il nome dell'artista e il titolo del brano</strong>, per leggere le etichette che gli utenti hanno dato a quel brano. I temi si aggiungono solo quando li confermi.</p>
+<p>Con il permesso di accesso ai file audio, l'app legge i file della cartella che scegli: titolo, artista, album, anno, genere, copertina e le playlist .m3u che si trovano nella stessa cartella. I file non vengono caricati da nessuna parte. Vengono modificati o rinominati solo quando cambi i tag di un brano, scegli tu di rinominarlo e dai ad Android il permesso di scrivere nella cartella.</p>
+<p>Per completare le informazioni che mancano (copertina, album, anno, genere), l'app invia al servizio di ricerca di iTunes (Apple) <strong>solo il nome dell'artista e il titolo del brano</strong>. Lo stesso succede per il brano in onda su una radio, per mostrarne la copertina. Se nella modifica dei tag tocchi «Cerca dal nome del file» o scrivi la «Canzone che senti», a iTunes vanno <strong>le parole del nome di quel file</strong> o <strong>quelle che hai scritto</strong>. Non vengono inviati il file né alcun identificativo tuo o del telefono.</p>
+<p>Per trovare i temi dei brani (per esempio Natale o Estate), o il genere e l'anno di quelli che iTunes non conosce, l'app prepara una richiesta con <strong>artista e titolo</strong> dei brani, che puoi copiare e incollare tu in Gemini o in un altro assistente; poi incolli la risposta nell'app. L'app non invia niente a Gemini da sola: il testo lo copi e lo incolli tu, e a quel punto vale l'informativa del servizio che usi. I dati si aggiungono solo quando li confermi.</p>
+<p>Se attivi il filtro della lingua negli MP3 (per esempio «Solo italiane»), per i brani il cui titolo non basta a capire la lingua l'app chiede a MusicBrainz il paese dell'artista, inviando <strong>solo il nome dell'artista</strong>.</p>
 <p>Se sposti un brano nel cestino dall'app, Android chiede ogni volta una conferma: il file resta recuperabile dal cestino per 30 giorni.</p>
 
 <h2>Servizi esterni che l'app contatta</h2>
@@ -76,8 +77,8 @@
   <tr><td>Ricerca Google</td><td>Testo della canzone, solo se lo chiedi</td><td>Artista e titolo del brano</td></tr>
   <tr><td>Server delle emittenti e dei loro fornitori di streaming</td><td>Ascolto delle radio e dei video</td><td>La richiesta del flusso audio o video</td></tr>
   <tr><td>Siti delle emittenti, RaiPlay Sound, Radioplayer</td><td>Titolo in onda, programma e conduttori</td><td>Il nome della radio o del programma</td></tr>
-  <tr><td>iTunes Search (Apple)</td><td>Copertine e informazioni sui brani</td><td>Artista e titolo del brano</td></tr>
-  <tr><td>MusicBrainz (MetaBrainz Foundation)</td><td>Temi suggeriti per i brani, solo se li chiedi</td><td>Artista e titolo del brano</td></tr>
+  <tr><td>iTunes Search (Apple)</td><td>Copertine e informazioni sui brani</td><td>Artista e titolo del brano; le parole del nome del file o quelle che scrivi, se cerchi un brano nella modifica dei tag</td></tr>
+  <tr><td>MusicBrainz (MetaBrainz Foundation)</td><td>Paese dell'artista per il filtro della lingua degli MP3, solo se lo attivi</td><td>Il nome dell'artista</td></tr>
   <tr><td>Siti delle radio, myradioonline.it, Google, DuckDuckGo</td><td>Loghi delle radio</td><td>L'indirizzo del sito della radio</td></tr>
 </table>
 <p>I flussi delle radio arrivano dai server delle emittenti, che possono inserire pubblicità e trattare dati secondo le proprie informative. Radio GeGe non controlla quei servizi: per sapere come usano i dati, fai riferimento alle informative di ciascuno.</p>
